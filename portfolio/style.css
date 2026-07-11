@@ -1,0 +1,156 @@
+*{  margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: 'segoe UI';
+}
+
+:root{
+--dark-bg: #0a0a0a;
+--darker-bg: #050505;
+--accent: #4be8fa;
+--accent-glow: #0fa0d9;
+--text:#ffffff;
+}
+
+body{
+background-color: var(--dark-bg);
+color:var(--text);
+line-height:1.6;
+overflow-x: hidden;
+}
+
+/*navigation bar*/
+
+.navbar{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:1.5rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(10,10,10,0.95);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    border-bottom:1px solid rgba(255,25,255,0.1);
+}
+
+.logo{
+    font-size:1.8rem;
+    font-weight: 700;
+    color: var(--accent);
+    text-decoration: none;
+    position: relative;
+    padding:relative;
+    paffing-left: 2.5rem;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 500;
+    transition:all 0.3s ease;
+    position: relative;
+}
+
+
+.hero{
+    min-height: 100vh;
+    display:flex;
+    align-items: center;
+    padding:12% 5%;
+    background: radial-gradient(circle at 75% 30%,var);
+    (--accent-glow)0%, transparent 30%;
+}
+
+.hero-content {
+    flex: 1;
+    padding-right: 5rem;
+
+}
+
+.hero-image{
+    flex:1;
+    text-align: center;
+    position:relative;
+}
+
+.profile-image{
+    width:400px;
+    height: 400px;
+    border-radius: 50%;
+    object-fit: cover;
+    border:3px solid var(--accent-glow);
+    box-shadow: 0 0 50px var(--accent-glow);
+    animation: float 3s ease-in-out infinite;
+    filter: grayscale(0.2) contrast(1.1);
+}
+
+@keyframes float{
+    0%, 100% {transform: translate(0);}
+    50%{ transform: translateY(-15px);}
+    
+}
+
+.hero h1{
+    font-size: 4rem;
+    margin-bottom:1.5rem;
+    background: linear-gradient(45deg, var(--accent) 30%, #ffffff 70%);
+-webkit-background-clip: text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero p{
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    opacity:0.9;
+    max-width: 600px
+}
+
+.cta-buttom{
+    display:inline-block;
+    padding:1rem 2 rem;
+    background: linear-gradient(45deg,var(--accent), #214aed);
+    color:white;
+    border-radius:8px;
+    text-decoration: none;
+    transition:all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.skills{
+    padding: 5rem 5%;
+    background: var(--darker-bg);
+}
+
+footer{
+    background: var(--darker-bg);
+    padding: 3rrem 5%;
+    text-align:center;
+    border-top: 1px solid rgba(255,25,255,0.1);
+}
+
+.social-links{
+    margin-top: 2rem;
+    display:flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.social-links a{
+    color: var(--text);
+    font-size: 1.5rem;
+transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    color: var(--accent);
+    transform: translateY(-3px);
+}
